@@ -189,6 +189,8 @@ left_handed = false
 "Mod+Escape" = "session-quit"
 "Mod+Shift+Escape" = { action = "shortcuts-inhibit-toggle", allow_when_inhibited = true, repeat = false }
 "Mod+E" = { action = "spawn emacsclient -c -n", repeat = false }
+"Mod+B" = { action = "spawn firefox", repeat = false }
+"Mod+Shift+F" = { action = "spawn luciole", repeat = false }
 "Print" = "spawn noctalia msg screenshot-region"
 "Mod+Z" = { action = "spawn emacsclient -c -e '(progn (org-gtd-engage) (delete-other-windows))'", repeat = false		 }
 "Mod+V" = "spawn noctalia msg panel-toggle clipboard"
