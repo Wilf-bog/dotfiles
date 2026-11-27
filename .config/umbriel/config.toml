@@ -443,3 +443,7 @@ action = "overview-open"
 # Shade over a window while a modal dialog is attached to it.
 # [animation.dialogs]
 # dim = 0.3
+
+# Environment variables
+[environment]
+QT_QPA_PLATFORMTHEME = "xdgdesktopportal"
