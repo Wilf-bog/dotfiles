@@ -905,7 +905,7 @@ tests.el" "*-test.el" "*-tests.el" "LICENSE" "README*" "*-pkg.el"))))
 
 ;; Load Noctalia theme
 (add-to-list 'custom-theme-load-path "~/.emacs.d/themes/")
-(load-theme 'noctalia t)
+(load-theme 'noctalia nil)
 
 ;; Set background transparency for current frame
 (set-frame-parameter nil 'alpha-background 80)

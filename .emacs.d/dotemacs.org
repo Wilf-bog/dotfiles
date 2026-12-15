@@ -1863,7 +1863,7 @@ integrated auto-theme.
 #+begin_src emacs-lisp :tangle init.el
   ;; Load Noctalia theme
   (add-to-list 'custom-theme-load-path "~/.emacs.d/themes/")
-  (load-theme 'noctalia t)
+  (load-theme 'noctalia nil)
 #+end_src
 *** Transparency
 :PROPERTIES:
