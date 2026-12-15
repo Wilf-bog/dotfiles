@@ -175,7 +175,7 @@
 (setq window-divider-default-bottom-width 8)
 (setq window-divider-default-right-width 8)
 
-  (window-divider-mode 1)
+  (window-divider-mode nil)
 
 ;; Recent files
 
