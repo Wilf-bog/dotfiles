@@ -258,6 +258,7 @@ left_handed = false
 "Mod+WheelUp" = "window-focus-left"
 "Mod+WheelDown" = "window-focus-right"
 "Mod+O" = { action = "overview-toggle", repeat = false }
+"Mod+Shift+O" = { action = "overview-toggle spread", repeat = false }
 "Mod+G" = "workspace-set-layout toggle scrolling stacking dwindle"
 
 # Workspaces
@@ -434,6 +435,9 @@ blur_optimized = false
 enabled = true
 delay_ms = 500
 action = "overview-open"
+
+[overview.spread]
+workspace_strip = true
 
 # Optional live workspace reveal (see docs/user/animation.md).
 # Add the bundled effects/animation/workspace_wipe/effect.toml to your includes.
