@@ -13,7 +13,7 @@
 # Optional split configuration
 # https://docs.noctalia.dev/umbriel/configuration/#include
 [include]
-files = []
+files = ["/usr/share/umbriel/effects/border/pulse/effect.toml"]
 
 [include.optional]
 files = ["outputs.toml", "noctalia.toml"]
@@ -132,8 +132,8 @@ radius = 3
 # "Mod+Ctrl+E" = "effect-border-toggle"
 # "Mod+Alt+E" = "effect-border-reset"
 #
-# [effects]
-# border = "pulse"
+[effects]
+border = "pulse"
 
 # ==============================================================================
 # Input
