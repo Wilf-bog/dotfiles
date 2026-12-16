@@ -90,13 +90,13 @@ autostart = ["noctalia"]
 radius = 3
 
 # Optional title bar with modifier-free dragging and floating frame resizing.
-# [appearance.title_bar]
-# mode = "on" # Follow client decoration preferences.
+[appearance.title_bar]
+mode = "off" # Follow client decoration preferences.
 # Use "negotiated" to hide bars on Wayland windows that do not negotiate decorations.
 # Use "forced" to always show bars, or "off" to hide them. Window rules can override this.
-# height = 28
-# font = "sans 10"
-# button_position = "right" # or "left"
+height = 28
+font = "aporetic sans 10"
+button_position = "right" # or "left"
 # buttons = ["minimize", "maximize", "close"] # From the title outward; leave one out to hide it.
 # button_corner_radius = -1 # Follow the window's corner_radius; 0 makes square buttons.
 
@@ -337,6 +337,12 @@ default_extent_fraction = 0.5
 # moves anything behind them.
 [[window_rule]]
 blur = true
+
+# Title bars only in the stacking layout
+[[window_rule]]
+match.layout = "stacking"
+title_bar = "on"
+
 
 [[window_rule]]
 match.app_id = "^dev.noctalia.Noctalia$"
