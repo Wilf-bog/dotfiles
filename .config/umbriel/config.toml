@@ -458,7 +458,7 @@ workspace_strip = true
 # dim = 0.3
 
 [animation.windows_drag]
-physics = true
+physics = false
 
 # Environment variables
 [environment]
